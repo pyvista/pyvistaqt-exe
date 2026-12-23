@@ -2,7 +2,7 @@
 import os
 import sys
 
-os.environ["QT_API"] = "pyqt5"
+os.environ["QT_API"] = "pyqt6"
 
 import numpy as np
 import pyvista as pv
@@ -56,7 +56,7 @@ class MyMainWindow(MainWindow):
 
     def add_menus(self):
         file_menu = self.main_menu.addMenu("File")
-        exitButton = QtWidgets.QAction("Exit", self)
+        exitButton = QtGui.QAction("Exit", self)
         exitButton.setShortcut("Ctrl+Q")
         exitButton.triggered.connect(self.close)
         file_menu.addAction(exitButton)
@@ -109,8 +109,8 @@ if __name__ == "__main__":
         ]
 
     mesh_menu = window.main_menu.addMenu("Mesh")
-    add_doge_action = QtWidgets.QAction("Add Doge", window)
+    add_doge_action = QtGui.QAction("Add Doge", window)
     add_doge_action.triggered.connect(add_doge)
     mesh_menu.addAction(add_doge_action)
 
-    sys.exit(app.exec_())
+    sys.exit(app.exec())
