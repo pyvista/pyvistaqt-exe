@@ -1,7 +1,7 @@
 numpy
-pyinstaller==6.1.0
-PyQt5
-pytest==7.4.0
+pyinstaller==6.22.3
+PyQt6
+pytest==9.2.0
 pyvista
 pyvistaqt
 vtk
